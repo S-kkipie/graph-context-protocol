@@ -364,6 +364,21 @@ Key points:
 - [Biome Documentation](https://biomejs.dev)
 - [Zod Documentation](https://zod.dev)
 
+## Paper y mi parte
+
+> *English:* This repository backs the IJACSA 2026 paper comparing Graph Context Protocol (GCP) against Agent2Agent (A2A). See the paper link below.
+
+**Paper:** *Read-First and Role-Gated Context Federation for Multi-Agent LLM Systems: A Controlled Multi-Model Comparison with Point-to-Point Messaging*. International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 17, No. 10, octubre de 2026. DOI: [10.14569/IJACSA.2026.0171094](https://doi.org/10.14569/IJACSA.2026.0171094) (acceso abierto).
+
+Compara GCP (lectura primero, acceso por rol y capacidad, registro de procedencia) contra dos variantes de A2A (estándar y con punto de aplicación de políticas y auditoría): 6 modelos, 5 escenarios y 2,475 ejecuciones. Según el paper, GCP y A2A con auditoría bloquearon todos los accesos no autorizados, mientras que A2A base los permitió todos.
+
+**Autores:** Adrian Issac y Ryan Valdivia, con la asesoría de Karim Guevara y Norka Bedregal Alpaca.
+
+**Mi parte (Ryan Valdivia)**, según el historial de commits:
+
+- Evaluación: escenario de acceso forzado (*forced-access probe*) y métrica de contención, scripts de ejecución por modelo, y la comparación multimodelo con modelos locales y en la nube.
+- Redacción del paper: portado a la plantilla oficial de IJACSA, bibliografía, secciones requeridas, diagramas de metodología y curvas de crecimiento, traducción al español.
+
 ## License
 
 MIT
